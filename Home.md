@@ -1,1 +1,1 @@
-https://nu-kenzie-susimararoberti.vercel.app/
+nu-kenzie-susimararoberti.vercel.app/
